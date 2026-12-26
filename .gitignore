@@ -1,0 +1,12 @@
+# 模型文件太大，不入库
+*.gguf
+*.rkllm
+models/
+
+# 源码与构建产物不入库
+src/
+build/
+runtime/
+
+# 临时文件
+*.tmp
